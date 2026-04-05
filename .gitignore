@@ -1,0 +1,50 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# (optional) keep notebooks but ignore outputs:
+# Uncomment below instead of *.ipynb if you want to track notebooks
+# *.ipynb
+# !notebooks/*.ipynb
+
+# =========================
+# HuggingFace / ML cache
+# =========================
+.cache/
+hf_cache/
+datasets/
+transformers_cache/
+
+# =========================
+# PyTorch / training artifacts
+# =========================
+*.pt
+*.pth
+checkpoints/
+outputs/
+runs/
+logs/
+
+# =========================
+# Conda / environment
+# =========================
+.env
+.venv
+env/
+venv/
+conda-meta/
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db

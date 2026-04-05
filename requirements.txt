@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+datasets
+trl
+peft
+bitsandbytes
+pandas
+matplotlib
+python-dotenv
+ipywidgets
